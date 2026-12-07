@@ -1,6 +1,6 @@
 # Customer Booking Prediction (Airline Holidays)
 
-This repository contains an end-to-end workflow to **predict whether a customer completes a booking** (`booking_complete`) using the provided customer booking dataset.
+This repository contains an end-to-end workflow to **predict whether a customer completes a booking** (`booking_complete`) using a customer booking dataset for an airline's holiday packages.
 
 ## What’s included
 - **Python pipeline**: data prep → model training → cross-validation → evaluation → feature importance
@@ -49,5 +49,12 @@ This will create:
 - Feature importance uses **permutation importance** (drop in ROC AUC when each feature is shuffled).
 
 ## Notes
-If you are required to use RandomForest specifically, you can swap the estimator in `src/train.py` and keep the same preprocessing and importance workflow. Logistic Regression is included as a strong, explainable baseline.
+Logistic Regression was chosen as an explainable baseline: each coefficient maps to a clear effect on booking likelihood, which suits a business audience. A tree ensemble such as Random Forest can be swapped into `src/train.py` with the same preprocessing and importance workflow.
 
+## Licence
+
+MIT. See [LICENSE](LICENSE).
+
+## Author
+
+Khadija Ahmad · [GitHub](https://github.com/KhadijaAhmad1)
